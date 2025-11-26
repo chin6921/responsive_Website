@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact form</title>
+     <link rel="stylesheet" href="rsw.css">
+</head>
+<body>
+   <header>
+    <nav class="topnav">
+        <div class="name">PulseSite</div>
+       
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+         <div class="logo">
+    <img src="logo.png" alt="PulseSite Logo" height="40">
+</div>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+    </nav>
+</header>
+<main class="container">
+   <section id="contact-section">
+            <h2>Contact Us</h2>
+            <form id="contactForm" onsubmit="return validateForm(event)">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required minlength="2">
+                <span class="error-message" id="nameError"></span>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="emailError"></span>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <span class="error-message" id="messageError"></span>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section> 
+        </main>
+</body>
+</html>
